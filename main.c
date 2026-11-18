@@ -221,7 +221,7 @@ void draw_interface() {
         mvaddch(i, BOARD_LEFT + BOARD_WIDTH * 2 + SIDEBAR_WIDTH, ACS_VLINE);
     }
     // 侧边栏内容
-    mvaddstr(0, BOARD_LEFT + BOARD_WIDTH * 2 + 1, "rotate: w/W/up ksy");
+    mvaddstr(0, BOARD_LEFT + BOARD_WIDTH * 2 + 1, "rotate: w/W/up key");
     mvaddstr(1, BOARD_LEFT + BOARD_WIDTH * 2 + 1, "fast fall: s/S/down key");
     mvaddstr(2, BOARD_LEFT + BOARD_WIDTH * 2 + 1, "right: d/D/right key");
     mvaddstr(3, BOARD_LEFT + BOARD_WIDTH * 2 + 1, "left: a/A/left key");
